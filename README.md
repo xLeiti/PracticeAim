@@ -101,8 +101,8 @@ Open **`cfg\practiceaim\main.cfg`** in the text editor of your choice. We use VS
 Search the file for **`<YOUR_`** (<kbd>Ctrl</kbd> + <kbd>F</kbd>) and replace the placeholder, including the `< >`, with any free key.
 
 ```diff
-- bind "<YOUR_KEY>" "pa_start"
-+ bind "m" "pa_start"
+- bind "<YOUR_KEY>" ";+practiceaim"
++ bind "m" ";+practiceaim"
 ```
 
 <!-- SCREENSHOT: the start key in main.cfg -->
