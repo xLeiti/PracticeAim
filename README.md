@@ -145,7 +145,7 @@ The settings menu and the console commands are host only. The settings apply to 
 
 | Command | Description |
 |---|---|
-| `pa_start` | Starts PracticeAim. Again: restarts it. |
+| `+practiceaim` | Starts PracticeAim. Again: restarts it. |
 | `practiceaim` | Lists all commands. |
 | `-practiceaim` | Removes every entity the script created. |
 | `pa_menu [on/off]` | Opens or closes the settings menu. |
