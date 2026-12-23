@@ -267,6 +267,8 @@ If you want to support this passion project, feel free to leave a star on this r
 
 If you insist on leaving a donation: [**Steam Trade Link**](https://steamcommunity.com/tradeoffer/new/?partner=147615456&token=BeNwKutA)
 
+Huge thanks to Becke for supporting this project with a donation 🤍
+
 ## Shoutouts
 
 | | |
