@@ -4,7 +4,7 @@ A lightweight standalone config + cs_script for **Counter-Strike 2**, extracted 
 
 > **Author:** Leiti
 
-PracticeAim works on any map. The Strafe-Graph draws your speed of the last 5 seconds with every shot, hit and jump on it: you see whether you stopped in time before you shot, how much speed your bhops kept and how many perfs you hit in a row. Further features include a Keypress-Overlay, damage logging, floating damage numbers and a spread circle around your crosshair.
+PracticeAim works on any map. The Strafe-Graph draws your speed of the last 5 seconds with every shot, hit and jump on it: you see whether you stopped in time before you shot, how much speed your bhops kept and how many perfs you hit in a row. Further features include a Keypress-Overlay, damage logging, floating damage numbers and a spread circle where your bullets go.
 
 <img width="1920" height="1440" alt="20261223123533_1" src="https://github.com/user-attachments/assets/7fb5d2e4-a208-49ee-8ca0-999d0a0feb5a" />
 
@@ -32,7 +32,8 @@ PracticeAim works on any map. The Strafe-Graph draws your speed of the last 5 se
 - **Keypress overlay**: your keys, speed and position on screen, wherever you want it.
 - **Damage logging**: every hit with weapon, damage and hit group in a message feed. The settings menu keeps the last 200 messages.
 - **Floating damage numbers**: over the players that were hurt, in six colors.
-- **Show spread**: your weapon's true inaccuracy and spread around the crosshair.
+- **Show spread**: your weapon's true inaccuracy and spread where your bullets go, with a static crosshair in the center.
+- **Show custom impacts**: a glowing dot where your bullets hit, green if the shot was accurate and red if not. You also see it through walls.
 - **Settings menu**: every setting with a description, the message history and the changelog.
 
 ---
@@ -138,6 +139,7 @@ The settings menu and the console commands are host only. The settings apply to 
 | Keypress overlay | own keys, or the watched player's while spectating | no |
 | Damage lines, floating damage numbers | everybody's | everybody's |
 | Show spread | yes | no |
+| Show custom impacts | everybody's | everybody's |
 
 ---
 
@@ -182,7 +184,12 @@ Change them in the settings menu, or with `pa_settings --<setting> <value>`. To 
 | `keypresses_x` | 0 | -2047 to 2047 | Overlay position right of its default place (set it with MOVE in the settings menu). |
 | `keypresses_y` | 0 | -2047 to 2047 | Overlay position below its default place. |
 | **CROSSHAIR** | | | |
-| `show_spread` | off | on/off | Your weapon's true inaccuracy and spread around the crosshair (`weapon_debug_spread_show`). |
+| `show_spread` | off | on/off | Your weapon's true inaccuracy and spread where your bullets go, with a static crosshair in the center (`weapon_debug_spread_show`). |
+| **IMPACTS** | | | |
+| `show_impacts` | off | on/off | A glowing dot where everybody's bullets hit, visible through walls: green for an accurate shot, red for an inaccurate one. |
+| `impact_stay` | 1 | 0-5 s | How long the last dot stays when no bullet follows. |
+| `impact_trail` | 0.1 | 0-0.5 s | How long older dots take to fade out once the next bullet hits. With an AK, 0.1 shows one older dot, 0.3 three and 0.5 five. |
+| `impact_fade` | 0.5 | 0-2 s | How long the last dot takes to fade out after it has stayed. |
 | **SETTINGS MENU** | | | |
 | `reload_open_settings` | on | on/off | [RELOAD] opens the settings menu. Off: bind `pa_menu` to a key instead. |
 
