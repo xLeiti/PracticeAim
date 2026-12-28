@@ -45,7 +45,7 @@ PracticeAim works on any map. The Strafe-Graph draws your speed of the last 5 se
 
 On this page, click the green **Code** button and choose **Download ZIP**.
 
-<!-- SCREENSHOT: Download ZIP on the PracticeAim page -->
+<img width="1280" height="720" alt="0-download-zip (1)" src="https://github.com/user-attachments/assets/4f1da812-afb7-4c4e-ac7e-47a25fdc2905" />
 
 ### 1. Open the game properties
 
@@ -63,7 +63,7 @@ On the **General** tab, scroll down to **Launch Options** and add:
 
 `-disable_workshop_command_filtering` is required for the script to work on workshop maps.
 
-<!-- SCREENSHOT: launch options with practiceaim/main -->
+<img width="1280" height="720" alt="2-launch-options (2)" src="https://github.com/user-attachments/assets/527544dc-5fe8-49bb-9838-24adafb7e19f" />
 
 ### 3. Open the game folder
 
@@ -87,7 +87,7 @@ C:\Program Files (x86)\Steam\steamapps\common\Counter-Strike Global Offensive\ga
 
 Open the downloaded zip and drag the **`practiceaim`** folder into `cfg`.
 
-<!-- SCREENSHOT: the practiceaim folder in cfg -->
+<img width="1280" height="720" alt="5-copy-practiceaim (1)" src="https://github.com/user-attachments/assets/8732ce44-a48c-4e82-9835-cb43a9e2d366" />
 
 > [!IMPORTANT]
 > Make sure `main.cfg` sits directly inside `cfg\practiceaim\` and not in a nested folder like `cfg\practiceaim\practiceaim\`.
@@ -96,7 +96,7 @@ Open the downloaded zip and drag the **`practiceaim`** folder into `cfg`.
 
 Open **`cfg\practiceaim\main.cfg`** in the text editor of your choice. We use VS Code: right-click `main.cfg` → **Open with Code**.
 
-<!-- SCREENSHOT: Open with Code on main.cfg -->
+<img width="1280" height="720" alt="6-open-main-cfg (1)" src="https://github.com/user-attachments/assets/4fbe8f84-aedc-4573-8698-f3a6741157a3" />
 
 ### 7. Set your start key
 
@@ -107,7 +107,7 @@ Search the file for **`<YOUR_`** (<kbd>Ctrl</kbd> + <kbd>F</kbd>) and replace th
 + bind "m" ";+practiceaim"
 ```
 
-<!-- SCREENSHOT: the start key in main.cfg -->
+<img width="1280" height="720" alt="7-edit-binds (1)" src="https://github.com/user-attachments/assets/4b18203d-84dc-4e28-af77-4c2480479ea5" />
 
 Save the file. That's it. Start Counter-Strike 2 and the config loads automatically.
 
