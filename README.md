@@ -110,7 +110,7 @@ Search the file for **`<YOUR_`** (<kbd>Ctrl</kbd> + <kbd>F</kbd>) and replace th
 
 Save the file. That's it. Start Counter-Strike 2 and the config loads automatically.
 
-Join an offline map and press your `pa_start` key. Press it again to restart PracticeAim. Enjoy!
+Join an offline map and press your `+practiceaim` key. Press it again to restart PracticeAim. Enjoy!
 
 ---
 
@@ -121,6 +121,7 @@ Press **[RELOAD]** to open the settings menu. If you'd rather use another key, t
 | Key | Action |
 |---|---|
 | [RELOAD] | Opens and closes the settings menu. While you move an overlay: puts it back. |
+| ESC | Closes the settings menu. While you move an overlay: puts it back. |
 | [USE] | While you move an overlay: keeps the new position. |
 
 Almost everything also has a console command. Type `practiceaim` in the console for the full list.
@@ -138,7 +139,7 @@ The settings menu and the console commands are host only. The settings apply to 
 | Move the strafe graph | yes | no, always at the default position |
 | Keypress overlay | own keys, or the watched player's while spectating | no |
 | Damage lines, floating damage numbers | everybody's | everybody's |
-| Show spread | yes | no |
+| Show spread, show game decals | yes | no |
 | Show custom impacts | everybody's | everybody's |
 
 ---
@@ -151,6 +152,7 @@ The settings menu and the console commands are host only. The settings apply to 
 | `practiceaim` | Lists all commands. |
 | `-practiceaim` | Removes every entity the script created. |
 | `pa_menu [on/off]` | Opens or closes the settings menu. |
+| `-pa_menu` | Closes the settings menu. MOVE or the export bar closes first. |
 | `pa_settings` | Lists all settings with their values. |
 | `pa_settings --<setting> <value> ...` | Changes settings (see [Settings](#settings)). |
 | `pa_strafegraph [on/off]` | Everybody's strafe graph. |
@@ -186,12 +188,16 @@ Change them in the settings menu, or with `pa_settings --<setting> <value>`. To 
 | **CROSSHAIR** | | | |
 | `show_spread` | off | on/off | Your weapon's true inaccuracy and spread where your bullets go, with a static crosshair in the center (`weapon_debug_spread_show`). |
 | **IMPACTS** | | | |
-| `show_impacts` | off | on/off | A glowing dot where everybody's bullets hit, visible through walls: green for an accurate shot, red for an inaccurate one. |
+| `show_game_decals` | on | on/off | Show the game's bullet holes and blood (`r_csgo_render_decals`). Only changes your own screen. |
+| `show_impacts` | off | on/off | A glowing dot where the bullets of players and bots hit, visible through walls: green for an accurate shot, red for an inaccurate one. |
+| `impact_mode` | first | first/all/last (0-2) | Shows a dot at a bullet's first impact, at all of its impacts or only at its last impact. |
+| `impact_double_brightness` | off | on/off | Two effects on top of each other for every dot, so it is twice as bright. |
 | `impact_stay` | 1 | 0-5 s | How long the last dot stays when no bullet follows. |
 | `impact_trail` | 0.1 | 0-0.5 s | How long older dots take to fade out once the next bullet hits. With an AK, 0.1 shows one older dot, 0.3 three and 0.5 five. |
 | `impact_fade` | 0.5 | 0-2 s | How long the last dot takes to fade out after it has stayed. |
 | **SETTINGS MENU** | | | |
 | `reload_open_settings` | on | on/off | [RELOAD] opens the settings menu. Off: bind `pa_menu` to a key instead. |
+| `esc_close_settings` | on | on/off | ESC closes the settings menu. Off: bind `-pa_menu` to a key instead. |
 
 ---
 
