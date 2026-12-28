@@ -6,7 +6,8 @@ A lightweight standalone config + cs_script for **Counter-Strike 2**, extracted 
 
 PracticeAim works on any map. The Strafe-Graph draws your speed of the last 5 seconds with every shot, hit and jump on it: you see whether you stopped in time before you shot, how much speed your bhops kept and how many perfs you hit in a row. Further features include a Keypress-Overlay, damage logging, floating damage numbers and a spread circle where your bullets go.
 
-<img width="1920" height="1440" alt="20261223123533_1" src="https://github.com/user-attachments/assets/7fb5d2e4-a208-49ee-8ca0-999d0a0feb5a" />
+
+<img width="2560" height="1440" alt="20261228194957_1" src="https://github.com/user-attachments/assets/2d105113-e494-456f-964f-ef07ec1e07c4" />
 
 
 ## Contents
